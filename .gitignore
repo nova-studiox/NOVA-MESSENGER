@@ -1,0 +1,54 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+__pycache__/
+*.pyc
+*.db
+*.backup
+*.pre_api
+*.backup_*
+
+# NOVA private credentials
+.env
+.env.*
+!.env.example
+backend/.env
+
+# NOVA local backups and databases
+backups/
+**/backups/
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# All local backup files
+*.backup*
+*.bak
+*.tar.gz
+
+# Additional local backup variants
+*.before_*
+*.login_backup
+*.debug
